@@ -1,0 +1,9 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TikTok girişi</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6}code{display:block;word-break:break-all;background:#f3f3f3;padding:12px;border-radius:8px;font-size:15px}</style></head>
+<body><h1>TikTok girişi</h1><div id="m"></div>
+<script>
+var p=new URLSearchParams(location.search),c=p.get("code"),e=p.get("error");
+document.getElementById("m").innerHTML = c
+ ? "<p>Giriş tamam. Bu sayfanın tam adresini (adres çubuğundaki yazının hepsini) kopyalayıp programa yapıştır.</p>"
+ : "<p>Kod gelmedi" + (e ? ": " + e.replace(/[<>]/g,"") : "") + "</p>";
+</script></body></html>
